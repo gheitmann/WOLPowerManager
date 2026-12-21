@@ -1,0 +1,13 @@
+{
+  "name": "WOL-PowerManager",
+  "id": "b7d1e9a2-5c34-4f61-9f7e-0d2a6c8b1e54",
+  "version": [0, 5, 0, 999],
+  "author": "seppi2204; clean-room MediaPortal 1.39 rebuild by gheitmann",
+  "homepage": "https://github.com/gheitmann/WOLPowerManager",
+  "forum_page": "https://forum.team-mediaportal.com/",
+  "description": "Wake-on-LAN power manager for MediaPortal 1.39",
+  "release_date": "2026-12-21T00:00:00",
+  "files": [
+    {"local": "bin/Release/WOLPowerManager.dll", "dest": "%Plugins%\\process\\WOLPowerManager.dll"}
+  ]
+}
