@@ -1,5 +1,13 @@
 # WOL-PowerManager 0.5.0.999 for MediaPortal 1.39
 
+## Original project
+
+- Original repository: https://www.team-mediaportal.com/extensions/plugins/system-utilities/automation/wol-powermanager
+- Original author(s): jojo1411, seppi2204
+- Licence: GNU General Public License (per the original extension listing).
+- This repository is an unofficial MediaPortal 1.39 port maintained by the
+  Mediaportal-Plugin-Team. All credit for the original work remains with its authors.
+
 Clean-room 1.39 rebuild of WOL-PowerManager (author seppi2204, version 0.5.0.4): sends Wake-on-LAN magic packets when MediaPortal starts and stops.
 
 ## Status
